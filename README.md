@@ -7,10 +7,11 @@ Demonstrate practical incident response methodology, threat analysis, and remedi
 
 ## Contents
 
-### LetsDefend — SOC Alert Analysis
+### LetsDefend - SOC Alert Analysis
 | ID | Alert Title | Category | Status |
 |----|-----------|----------|--------|
-| 0263 | Arbitrary File Read on Check Point Gateway | Path Traversal | Malicious |
+| 263 | Arbitrary File Read on Check Point Gateway | Path Traversal | Malicious |
+| 320 | CVE‑2025‑53770 SharePoint ToolShell Auth Bypass and RCE | Webshell | Malicious |
 
 ## Environment Notes
 All analysis conducted in simulated/lab environment.
